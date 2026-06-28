@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task3</title>
+    <link rel="icon" type="image/x-icon" href="icons/focus1.png">
+    <style>
+        body{
+           background:linear-gradient(to right,coral,yellow);
+
+        }
+        form{
+            margin: 30px 0 0 500px;
+            font-size: 25px;
+            font-family: cursive;
+            color: blue;
+            font-weight: bold;
+        }
+        textarea{
+            margin-left: 80px;
+            height: 50px;
+            width: 300px;
+            vertical-align: middle; 
+        }
+        input{
+            width: 250px;
+            height: 25px;
+        }
+        h1{
+            margin-left: 550px;
+            font-weight: bold;
+            font-size: 40px;
+            font-family:cursive;
+        }
+        input[type="button"]{
+            background-color: orange;
+            margin-left: 140px;
+            width: 90px;
+            height: 45px;
+            font-size: 20px;
+            border-color: black;
+            font-weight:bold;
+            border-radius: 30px;
+
+            
+        }
+
+        /* input::-ms-reveal {
+            display: none;
+        } */
+    </style>
+</head>
+<body>
+    <h1>Registration form</h1>
+    <form>
+        <label for="id">Id:</label>
+        <input type="text" id="id" name="id" style="margin-left: 162px;"> <br> <br>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" style="margin-left: 123px;"> <br> <br>
+        <label for="course">Course:</label>
+        <input type="text" id="course" name="course" style="margin-left: 110px;"> <br> <br>
+        <label for="branch">Branch:</label>
+        <input type="text" id="branch" name="branch" style="margin-left: 108px;"> <br> <br>
+        <label for="rollno">Rollno:</label>
+        <input type="text" id="rollno" name="rollno" style="margin-left: 120px;"> <br> <br>
+        <label for="mail">Email_Address:</label>
+        <input type="email" id="mail" name="mail" style="margin-left: 15px;"> <br> <br>
+        <label for="uname">User_Name:</label>
+        <input type="text" id="uname" name="uname" style="margin-left: 50px;"> <br> <br>
+        <label for="about">About Us:</label>
+        <textarea name="about" id="about"></textarea> <br> <br>
+        <!-- <input type="text" id="about" name="about" style="margin-left: 85px;"> <br> <br> -->
+        <label for="pw">Password:</label>
+        <input type="password" id="pw" name="pw" style="margin-left: 80px;"> <br> <br>
+        <input type="button" value="Add">
+    </form>
+</body>
+</html>
